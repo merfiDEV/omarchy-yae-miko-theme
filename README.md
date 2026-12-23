@@ -2,6 +2,8 @@
 
 A warm, light Omarchy theme inspired by Yae Miko and Japanese shrine imagery. The palette uses cream surfaces, soft plum text, and sakura pink accents.
 
+![Yae Miko Omarchy theme preview](preview.png)
+
 ## Install
 
 ```sh
