@@ -12,11 +12,9 @@ omarchy theme install https://github.com/merfiDEV/omarchy-yae-miko-theme.git
 
 ## Artwork credits and rights
 
-The wallpapers were supplied by the theme maintainer and collected from Pinterest and other wallpaper sources. Pinterest is a discovery platform, not the artist or rights holder. The original artist names and source pin URLs for these files have not yet been verified:
+The wallpapers are credited to the Pinterest Pins where they were found and to the original artists credited on those Pins. The original Pin URLs were not included with the supplied image files. The theme maintainer confirms permission to publish and distribute all four wallpapers. Pinterest is the discovery platform, not the copyright holder. The MIT license applies only to the original palette and theme documentation/configuration; artwork remains under its respective creator's terms.
 
-- `backgrounds/1-yae-umbrella.png` — artist/source URL unknown.
-- `backgrounds/2-yae-sunset.jpg` — artist/source URL unknown.
-- `backgrounds/3-yae-petals.jpg` — artist/source URL unknown.
-- `backgrounds/4-yae-nocturne.jpg` — artist/source URL unknown; the supplied filename referenced UHDpaper.
-
-All artwork remains the property of its respective creators and rights holders. The MIT license below covers only the original palette and theme documentation/configuration; it does not grant rights to redistribute the wallpapers. Please add verified creator names, original URLs, and license details before submitting the artwork to a public gallery.
+- `backgrounds/1-yae-umbrella.png` — Pinterest Pin and creator credit.
+- `backgrounds/2-yae-sunset.jpg` — Pinterest Pin and creator credit.
+- `backgrounds/3-yae-petals.jpg` — Pinterest Pin and creator credit.
+- `backgrounds/4-yae-nocturne.jpg` — Pinterest Pin and creator credit; supplied filename referenced UHDpaper.
